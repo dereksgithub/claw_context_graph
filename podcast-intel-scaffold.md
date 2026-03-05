@@ -11,7 +11,7 @@ This is an open-source OpenClaw skill published to GitHub and ClawHub. It must f
 ## Product Philosophy (Non-Negotiable Design Principles)
 
 1. **Convert ambient absorption into directed learning.** Podcasts are high-value content consumed in a low-retention medium. The skill must capture structure and extract takeaways so the user retains what audio alone cannot provide.
-2. **Hands-free by default.** The user should be able to say "brief me on podcasts" or have a cron trigger — no manual feed management beyond initial setup.
+2. **Hands-free by default.** The user should be able to say "brief me on podcasts" or have a cron trigger — no manual feed management beyond initial setup, in which the skills will ask the users to give their favourite podcast channels.
 3. **Time-value scoring.** Every episode gets a score: how much novel, relevant information does it contain per minute? The user's scarcest resource is attention, not money.
 4. **Cross-source deduplication.** If Huberman, Attia, and Rhonda Patrick all covered the same metabolic topic this week, surface the best treatment and flag the others as redundant.
 5. **Consumption diary.** Every episode the user is briefed on gets logged to a local structured file. This is the seed of a personal knowledge graph. The diary is append-only, local-first, and human-readable.
